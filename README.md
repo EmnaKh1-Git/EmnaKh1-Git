@@ -5,7 +5,7 @@ Final-year Software Architecture Engineering student at **ESPRIT**, looking for 
 
 ## What I work with
 - **Backend:** Java, Spring Boot (microservices), Node.js
-- **Frontend:** Angular, TypeScript, Flutter
+- **Frontend:** Angular, TypeScript, Flutter , React
 - **DevOps:** Docker, Kubernetes, Jenkins, SonarQube, Prometheus, Grafana
 - **Cloud & Security:** AWS, Keycloak, OAuth2, JWT
 - **AI:** Spring AI, Ollama, tool calling, RAG, scikit-learn
